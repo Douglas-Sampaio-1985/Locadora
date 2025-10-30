@@ -1,0 +1,6 @@
+@Locadora.WebAPI_HostAddress = http://localhost:5296
+
+GET {{Locadora.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
